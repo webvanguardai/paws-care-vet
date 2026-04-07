@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paws-care-vet.vercel.app/sitemap.xml
